@@ -1,0 +1,160 @@
+.container{ 
+display: flex;
+
+} 
+.container div{
+
+margin:10px;
+padding:25px;
+} 
+a:link{ color:rgb(43, 226, 226);
+  font-size:4em;
+font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+
+body{ background-image:url(Portfolioimages/NEWNEWNEWIMAGE.webp);
+  background-size:4500px; 
+  width:95%; 
+  height: 950px; 
+}  
+img.proof2{
+    float:right;
+    background-position: right;
+} 
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+
+}
+b{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif}
+.box div.header {
+  grid-area: header;
+  text-align: center;
+}
+.box div.menu {
+  grid-area: menu;
+}
+.box div.content {
+  grid-area: content;
+}
+.box div.footer {
+  grid-area: footer;
+  text-align: center;  
+} 
+p.welcome{font-family:'Times New Roman', Times, serif;font-size:75px;
+ text-decoration-line: underline;
+   display: flex;
+  justify-content: center;
+  align-items: center;}  
+.headline{ background-color: rgba(110, 207, 19, 0.856); 
+  border-style: solid;
+  border-width: 25px;
+  border-color: rgb(34,139,034);
+  border-style:groove;
+  font-size:1.4em;
+} 
+div.navigationbar{
+grid-area:menu;
+
+
+} 
+.navigationbar ul{
+list-style-type:none;
+margin:0;
+padding:0;
+
+} 
+
+.navigationbar li{
+padding:10px;
+margin-bottom: 7px;
+  border-style:groove;
+background-color:limegreen;
+border-color:forestgreen;
+border-width:15px;
+padding-right:5%;
+} 
+.navigationbar li:hover {
+background-color: azure;
+
+
+.new{
+ font-size:1.4em; 
+ 
+}
+
+
+}
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 3px;
+
+}
+.container div 
+.container div.header {
+  grid-area: header;
+  text-align: center;
+}
+.container div.menu {
+  grid-area: menu;
+}
+.container div.content {
+  grid-area: content;
+}
+.container div.footer {
+  grid-area: footer;
+  text-align: center;  
+} 
+.references{ display:grid; grid-template-areas:"header header" "menu content" "footer footer"; 
+grid-template-columns:1fr 3fr;
+gap: 3px;
+background-color:rgb(0, 255, 106);
+padding:5px;
+}
+.references div{background-color:azure;
+padding:10px;}
+.references div.header{ 
+grid-area:header;
+text-align:center;
+}
+.references div.menu{
+grid-area:menu;}
+.references div.content{
+    grid-area:content;
+} 
+.references div.footer{
+    grid-area: footer;
+    text-align:center;
+}  
+
+.game {
+  text-decoration-line: underline;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+}
+img.intheworks{
+  margin: auto;
+  display: block;
+ width: 85%;
+ height: 65%;
+} 
+p.class{
+font-size: 22px;
+}
+iframe.intheworks{
+  margin: auto;
+  display: block;
+ width: 65%;
+ height: 120%;
+} 

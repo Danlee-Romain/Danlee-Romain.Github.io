@@ -1,0 +1,87 @@
+body{ background-image:url(Portfolioimages/NEWNEWNEWIMAGE.webp);
+  background-size:4500px; 
+  width:95%; 
+  height: 950px; 
+} 
+.container{ 
+display: flex;
+background-color:rgb(0, 255, 106);
+} 
+.container div{
+
+margin:10px;
+padding:25px;
+}  
+
+a:link{ color:rgb(43, 226, 226);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size:3em;
+
+
+}
+.portfolio{ 
+display: flex;
+background-color:rgb(0, 255, 106);
+column-count:3;
+background-position:top left;
+padding:5px;
+background-color: darkgreen;
+} 
+.portfolio img {
+
+margin:10px;
+padding:25px;
+}  
+
+h1{font-family: 'Courier New', Courier, monospace;font-size:125px;} 
+p{font-family:Georgia, 'Times New Roman', Times, serif 35px;}
+
+div.navigationbar{
+grid-area:menu;
+
+
+} 
+.navigationbar ul{
+list-style-type:none;
+margin:0;
+padding:0;
+
+} 
+
+.navigationbar li{
+padding:10px;
+margin-bottom: 7px;
+  border-style:groove;
+background-color:limegreen;
+border-color:forestgreen;
+border-width:15px;
+padding-right:5%;
+} 
+.navigationbar li:hover {
+background-color: azure;
+
+
+
+
+}
+
+img.intheworks{
+  margin: auto;
+  display: block;
+ width: 65%;
+  height: 65%;
+} 
+div.paragraph{  
+border-style:solid; 
+border-color:rgb(0, 255, 106);
+border-width: 15px;
+padding:25px;
+background-color:rgb(39,149,39);
+font-size: 20px;
+}  
+p.class{
+font-size: 20px;
+}
+.gamer{
+  text-align: center;
+}

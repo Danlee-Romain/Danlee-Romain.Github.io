@@ -1,0 +1,113 @@
+body{ background-image:url(Portfolioimages/NEWNEWNEWIMAGE.webp);
+  background-size:4500px; 
+  width:95%; 
+  height: 950px; 
+} 
+.container{ 
+display:flex;
+
+} 
+.container div{
+
+margin:10px;
+padding:25px;
+}  
+img.intheworks{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+} 
+p.text{font-family: Georgia, 'Times New Roman', Times, serif; font-size:35px;
+
+}
+a.link{ color:rgb(43, 226, 226);
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size:3em;
+
+
+}
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 3px;
+
+}
+.container div 
+.container div.header {
+  grid-area: header;
+  text-align: center;
+}
+.container div.menu {
+  grid-area: menu;
+}
+.container div.content {
+  grid-area: content;
+}
+.container div.footer {
+  grid-area: footer;
+  text-align: center;  
+} 
+.references{ display:grid; grid-template-areas:"header header" "menu content" "footer footer"; 
+grid-template-columns:1fr 3fr;
+gap: 3px;
+background-color:rgb(0, 255, 106);
+padding:5px;
+}
+.references div{background-color:azure;
+padding:10px;}
+.references div.header{ 
+grid-area:header;
+text-align:center;
+}
+.references div.menu{
+grid-area:menu;}
+.references div.content{
+    grid-area:content;
+} 
+.references div.footer{
+    grid-area: footer;
+    text-align:center;
+}   
+p.welcome{font-family:'Times New Roman', Times, serif;font-size:25px; background-color: rgba(25, 131, 21, 0.534); border-color: rgba(9, 233, 46, 0.815); border-style: solid; border-width:5px;}
+b{font-family: 'Courier New', Courier, monospace;font-size:95px;} 
+div.paragraph{  
+border-style:solid; 
+border-color:rgb(039,134,39);
+border-width: 15px;
+padding:10px;
+background-color:rgb(7, 238, 111);
+
+} 
+
+div.navigationbar{
+grid-area:menu;
+
+
+} 
+.navigationbar ul{
+list-style-type:none;
+margin:0;
+padding:0;
+
+} 
+
+.navigationbar li{
+padding:10px;
+margin-bottom: 7px;
+  border-style:groove;
+background-color:limegreen;
+border-color:forestgreen;
+border-width:15px;
+padding-right:5%;
+} 
+.navigationbar li:hover {
+background-color: azure;
+
+
+
+
+}
